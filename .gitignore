@@ -38,6 +38,7 @@ unibee
 **/.agent
 .claude/*
 !.claude/skills/
+!.claude/rules/
 
 **/.docs/
 .ai-docs/
